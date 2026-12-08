@@ -1,0 +1,6 @@
+# Build
+bin/
+*.class
+
+# IDE
+.metadata/
