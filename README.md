@@ -41,21 +41,21 @@ Abaixo está o diagrama de classe do sistema:
 3. Compile e execute a classe principal `Main`.
 
 ## 👨‍💻 Colaboradores
-- **Lucas Barreto Olimpio** - R.A: 924100328  &nbsp;&nbsp;&nbsp;[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-barreto-olimpio-b161251b2/)
+- **Lucas Barreto Olimpio**  &nbsp;&nbsp;&nbsp;[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/lucas-barreto-olimpio-b161251b2/)
   
 
-- **Kelvin Felipe dos Santos** - R.A: 923200158  &nbsp;&nbsp;&nbsp;[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kelvin-felipe-dos-santos-a087bb230/)
+- **Kelvin Felipe dos Santos**  &nbsp;&nbsp;&nbsp;[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/kelvin-felipe-dos-santos-a087bb230/)
   
 
 
   
 
-- **Miguel Benites de Almeida** - R.A: 923209649  
-- **Thiago Rocha Santana** - R.A: 923204332
-- **Karen de Moraes Teixeira** - R.A: 924113300   
-- **Lavínia Alves** - R.A: 924112295  
-- **Viviane Souza** - R.A: 924105503  
-- **Ana Lucia Soares de Oliveira** - R.A: 324101704  
-- **Guilherme da Silva Ferreira** - R.A: 924111677
-- **Lucas Souza Monção Silva** - R.A: 924111289
+- **Miguel Benites de Almeida**  
+- **Thiago Rocha Santana**
+- **Karen de Moraes Teixeira**   
+- **Lavínia Alves**  
+- **Viviane Souza**  
+- **Ana Lucia Soares de Oliveira**  
+- **Guilherme da Silva Ferreira**
+- **Lucas Souza Monção Silva**
 
